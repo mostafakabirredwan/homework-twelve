@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-nunito: "Nunito", sans-serif;
+  --spacing-mycontainer: 1170px; 
+}
